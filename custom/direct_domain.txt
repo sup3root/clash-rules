@@ -3,11 +3,11 @@
 +.assets.mozilla.net
 +.cmct.xyz
 +.hdchina.org
++.hdwing.org
 +.open.cd
 +.push.services.mozilla.com
 +.springsunday.net
 +.totheglory.im
-+.hdwing.org
 appsec-mobile.meituan.com
 board.zash.run.place
 cms.iataglobal.cloud
