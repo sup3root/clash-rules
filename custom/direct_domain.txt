@@ -1,4 +1,4 @@
-# last updated: 2026-11-27
+# last updated: 2026-12-24
 
 +.assets.mozilla.net
 +.cmct.xyz
@@ -12,3 +12,4 @@ appsec-mobile.meituan.com
 board.zash.run.place
 cms.iataglobal.cloud
 emby.iataglobal.cloud
+mcdn.bilivideo.cn
