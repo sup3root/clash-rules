@@ -11,6 +11,6 @@
 appsec-mobile.meituan.com
 board.zash.run.place
 cms.iataglobal.cloud
+edge.mountaintoys.cn
 emby.iataglobal.cloud
 mcdn.bilivideo.cn
-edge.mountaintoys.cn
