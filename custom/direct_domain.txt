@@ -1,4 +1,4 @@
-# last updated: 2026-12-24
+# last updated: 2026-12-25
 
 +.assets.mozilla.net
 +.cmct.xyz
@@ -13,3 +13,4 @@ board.zash.run.place
 cms.iataglobal.cloud
 emby.iataglobal.cloud
 mcdn.bilivideo.cn
+edge.mountaintoys.cn
